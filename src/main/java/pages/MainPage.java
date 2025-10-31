@@ -170,4 +170,8 @@ public class MainPage {
         ((JavascriptExecutor) driver).executeScript("arguments[0].scrollIntoView(true);", logo);
         logo.click();
     }
+
+    public By getTextInputLocatorByIndex(int index) {
+        return By.id(String.format("accordion__panel-%d", index));
+    }
 }

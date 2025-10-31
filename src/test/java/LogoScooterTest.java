@@ -16,11 +16,6 @@ public class LogoScooterTest {
 
     @BeforeEach
     public void setUp() {
-        //System.setProperty("webdriver.chrome.driver", "src/main/resources/chromedriver.exe");
-        //driver = new ChromeDriver(); // Хром
-        //System.setProperty("webdriver.gecko.driver", "src/main/resources/geckodriver.exe");
-        //driver = new FirefoxDriver(); // Мозилла
-
         driver = WebDriverFactory.createDriver();
         mainPage = new MainPage(driver);
         orderScooterPage = new OrderScooterPage(driver);
